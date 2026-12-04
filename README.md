@@ -8,6 +8,10 @@ The Mac app bundles its clock and song cues. After installation it needs no
 Node.js, local server, checkout, or Tailscale connection. The clock works
 offline; YouTube playback requires internet access.
 
+[![Silent quarter-after-one demo](docs/assets/quarter-after-one.gif)](docs/assets/quarter-after-one.mp4)
+
+[Watch the silent video](docs/assets/quarter-after-one.mp4)
+
 ## Features
 
 - Four clock styles: Classic, Midnight, Heritage, and Minimal.
