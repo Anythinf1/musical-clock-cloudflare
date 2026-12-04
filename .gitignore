@@ -1,0 +1,19 @@
+node_modules
+.next
+out
+.vercel
+*.tsbuildinfo
+.env*
+.DS_Store
+
+# Generated native apps and release artifacts
+*.app/
+*.dmg
+*.zip
+.build/
+build/
+dist/
+*.xcuserstate
+xcuserdata/
+
+!.env.example
